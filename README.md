@@ -2,16 +2,16 @@
 
 A hands-on portfolio documenting practical security projects built within Microsoft Azure.
 
-The projects cover cloud infrastructure, identity and access management, network security, security monitoring, attack simulation, and incident response, with a focus on implementing security controls, analysing telemetry, and investigating suspicious activity.
+Covers cloud infrastructure, identity and access management, network security, security monitoring, attack simulation, and incident response.
 
 ## Projects
 
 ### 01. Azure Foundation
 
-Built the foundational Azure environment used throughout the portfolio.
+Established the foundational Azure environment used throughout the portfolio.
 
 - Azure resource deployment
-- Log Analytics Workspace
+- Log Analytics Workspace configuration
 - Microsoft Sentinel integration
 - Windows security telemetry
 - KQL log validation
@@ -25,14 +25,14 @@ Implemented identity management and access controls using Microsoft Entra ID and
 - User and group administration
 - Role-Based Access Control (RBAC)
 - Least-privilege access
-- Authentication and identity protection concepts
+- Authentication and identity protection
 - Privileged access management concepts
 
-[View Projects](./2.Identity-Security/)
+[View Project](./2.Identity-Security/)
 
 ### 03. Network Security
 
-Configured layered network security controls to restrict access and manage traffic across Azure workloads.
+Configured network security controls to manage and restrict traffic across Azure workloads.
 
 - Virtual Networks and subnet segmentation
 - Network Security Groups (NSGs)
@@ -59,11 +59,10 @@ Investigated security alerts and suspicious authentication activity using Micros
 
 Investigated controlled attack simulations using Microsoft Defender XDR to understand attacker behaviour and validate security detections.
 
-- Execution
-- Credential access
-- Privilege escalation
+- Execution and credential access
+- Privilege escalation concepts
 - Defence evasion
-- Lateral movement and discovery activity
+- Lateral movement and discovery
 - MITRE ATT&CK mapping
 - Advanced Hunting
 
@@ -81,6 +80,12 @@ Investigated a simulated phishing incident, assessing malicious indicators and p
 
 [View Project](./6.Incident-Response/)
 
+## Technical Challenges & Learning
+
+- Adapted to changes in Microsoft's security platforms, including updated interfaces, configuration workflows, and Defender capabilities.
+- Researched alternative configuration approaches when older tutorials and documentation no longer matched the current environment.
+- Developed familiarity with evolving Microsoft security tools through hands-on implementation and troubleshooting.
+
 ## Technologies
 
 - Microsoft Azure
@@ -95,6 +100,12 @@ Investigated a simulated phishing incident, assessing malicious indicators and p
 - Azure PowerShell
 - Azure CLI
 
+## Outcome
+
+Built a collection of practical Azure security projects covering infrastructure deployment, identity management, network protection, security monitoring, attack investigation, and incident response.
+
+**Key experience gained:** Cloud security configuration, identity and access management, security operations, KQL investigation, threat detection, and incident analysis.
+
 ---
 
-**Note:** Projects include hands-on Azure implementations, controlled security simulations, and simulated incident investigations. All scenarios are documented with their respective scope and context.
+**Note:** Projects include hands-on implementations and controlled security simulations in Azure.
