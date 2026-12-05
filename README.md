@@ -1,8 +1,8 @@
 # Azure Security Portfolio
 
-A hands-on portfolio documenting practical security projects built within Microsoft Azure.
+A collection of hands-on cloud security projects implemented within Microsoft Azure.
 
-Covers cloud infrastructure, identity and access management, network security, security monitoring, attack simulation, and incident response.
+Explores practical security engineering across cloud infrastructure, identity and access management, network security, security monitoring, threat detection, attack simulation, and incident response.
 
 ## Projects
 
